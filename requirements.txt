@@ -1,0 +1,3 @@
+json
+playwright.sync_api
+sync_playwright
